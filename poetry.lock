@@ -1720,14 +1720,14 @@ use-chardet-on-py3 = ["chardet (>=3.0.2,<8)"]
 
 [[package]]
 name = "shtab"
-version = "1.14.1"
+version = "1.14.2"
 description = "Automagic shell tab completion for Python CLI applications"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "shtab-1.14.1-py3-none-any.whl", hash = "sha256:5cf3e392728bce92f09ff508ca37d7ef3d0e22dc91301bb5c1bf72339acd4177"},
-    {file = "shtab-1.14.1.tar.gz", hash = "sha256:b05d36b83f4ac8887efae49c722f4feaa5b5529c700c365646ed78975cedd17b"},
+    {file = "shtab-1.14.2-py3-none-any.whl", hash = "sha256:05459b3dcfbae82b2d0ea18bf557e7547a3ac2f42e69d4ca6575ea2ae7383d6d"},
+    {file = "shtab-1.14.2.tar.gz", hash = "sha256:6e08308e8506a01c94aae409315c3267db9a070c479c911f0f8b3c4eb4ffaa4d"},
 ]
 
 [package.extras]
